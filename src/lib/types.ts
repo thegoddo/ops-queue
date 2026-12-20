@@ -1,12 +1,12 @@
-export type Skills = "api" | "ui" | "data" | "security";
+export type Skill = "api" | "ui" | "data" | "security";
 export type Priority = 1 | 2 | 3;
 export type UnassignedReason = "no_matching_skill" | "no_capacity";
 
 export interface SeedAgent {
     id: string;
     name: string;
-    skills: Skills[];
-    capacity: number;
+    skills: Skill[];
+    capacityPoints: number;
 }
 
 export interface SeedRequest {
@@ -14,7 +14,7 @@ export interface SeedRequest {
     title: string;
     priority: Priority;
     createdAt: string;
-    skills: Skills[];
+    skill: Skill;
     effortPoints: number;
 }
 
@@ -28,7 +28,7 @@ export interface RequestRecord {
     title: string;
     priority: Priority;
     createdAt: string;
-    skill: Skills;
+    skill: Skill;
     effortPoints: number;
     assignedAgentId: string | null;
     unassignedReason: UnassignedReason | null;
