@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+data/ops-queue.db
+data/ops-queue.db-shm
+data/ops-queue.db-wal
